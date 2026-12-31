@@ -15,21 +15,20 @@ significant (p = 0.076).
 
 ## What changed along with home advantage?
 
-Home minus away, average per match:
+Averages per match:
 
-| Stat | Before | Covid | After |
-|---|---|---|---|
-| Yellow cards | -0.36 | -0.01 | -0.27 |
-| Fouls | -0.57 | +0.53 | -0.37 |
-| Shots | +2.99 | +1.28 | +2.45 |
-| Shots on target (2013-14 onwards) | +0.90 | +0.44 | +0.75 |
+| Era | Yellows (home / away) | Fouls (home / away) | Shots (home / away) | On target* (home / away) |
+|---|---|---|---|---|
+| Before | 1.40 / 1.76 | 11.44 / 12.01 | 13.55 / 10.56 | 4.76 / 3.86 |
+| Covid | 1.43 / 1.44 | 11.21 / 10.68 | 12.64 / 11.36 | 4.46 / 4.02 |
+| After | 1.76 / 2.03 | 10.57 / 10.94 | 14.16 / 11.71 | 4.87 / 4.12 |
 
 During the Covid restrictions, the home side's edge in shots fell by more
-than half, and the usual referee-related gaps in cards and fouls closed or
-reversed. This is an association, not proof that crowds caused it.
+than half, and the usual gaps in cards and fouls closed or reversed. This is
+an association, not proof that crowds caused it.
 
-Average shots on target drops sharply in 2013-14 while total shots do not,
-which suggests a change in recording, so that row uses later seasons only.
+*Shots on target uses 2013-14 onwards. The average drops sharply that season
+while total shots do not, which suggests a change in recording.
 
 ## Method
 
