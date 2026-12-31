@@ -23,6 +23,11 @@ Averages per match:
 | Covid | 1.43 / 1.44 | 11.21 / 10.68 | 12.64 / 11.36 | 4.46 / 4.02 |
 | After | 1.76 / 2.03 | 10.57 / 10.94 | 14.16 / 11.71 | 4.87 / 4.12 |
 
+Testing the home minus away gaps: the Covid-period changes in yellow cards,
+fouls and shots are statistically significant (p < 0.0001), even allowing for
+eight tests. None of the post-Covid changes passes that stricter threshold
+(0.05 / 8), so there is no strong evidence of a lasting shift.
+
 During the Covid restrictions, the home side's edge in shots fell by more
 than half, and the usual gaps in cards and fouls closed or reversed. This is
 an association, not proof that crowds caused it.
